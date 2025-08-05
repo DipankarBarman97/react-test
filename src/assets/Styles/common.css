@@ -1,0 +1,129 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 4rem;
+  height: 70px;
+  box-shadow: 1px 1px 4px gray;
+}
+nav span {
+  font-size: 2rem;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+}
+nav ul li {
+  list-style: none;
+  font-size: 1.5rem;
+}
+nav ul li a {
+  color: #000;
+  text-decoration: none;
+}
+
+/* Page Header */
+.page-header {
+  background: linear-gradient(to right, #ff0000, #0000ff);
+  padding: 4rem;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  height: 400px;
+}
+
+.page-header .overlay {
+  max-width: 800px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.page-header h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+/* Conatct Form */
+
+.form-wrapper {
+  width: 100%;
+  height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 1px 1px 4px gray;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.input-wrapper input {
+  padding: 8px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 20px;
+}
+form button {
+  background-color: purple;
+  color: #fff;
+  padding: 8px;
+  font-size: 20px;
+  border-radius: 8px;
+}
+
+/* Counter Box */
+.counter-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  gap: 1rem;
+}
+
+.counter-box h4 {
+  font-size: 2rem;
+}
+.counter-box button {
+  min-width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.about-page-light {
+  background-color: #fff;
+  color: #000;
+}
+.about-page-dark {
+  background-color: #000;
+  color: #fff;
+}
